@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Estacionamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Controle de Estacionamento MVP</h1>
+
+    <div class="container">
+        <div class="card">
+            <h2>Cadastrar Veículo</h2>
+            <form id="formCadastro">
+                <input type="text" id="cadPlaca" placeholder="Placa (ex: ABC1234)" required>
+                <input type="text" id="cadModelo" placeholder="Modelo do Veículo" required>
+                <select id="cadTipo">
+                    <option value="comum">Comum</option>
+                    <option value="prioritario">Prioritário</option>
+                </select>
+                <button type="submit">Cadastrar</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Movimentação</h2>
+            <form id="formMovimentacao">
+                <input type="text" id="movPlaca" placeholder="Placa do Veículo" required>
+                <button type="button" id="btnEntrada">Registrar Entrada</button>
+                <button type="button" id="btnSaida">Registrar Saída</button>
+            </form>
+            <p id="mensagem" class="msg"></p>
+        </div>
+
+        <div class="card painel">
+            <h2>Status do Estacionamento</h2>
+            <h3>Vagas Disponíveis: <span id="vagasLivres">...</span></h3>
+            <h4>Veículos Estacionados:</h4>
+            <ul id="listaEstacionados"></ul>
+            
+            <button id="btnRelatorio" style="margin-top: 20px;">Gerar Relatório do Dia (SQL)</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

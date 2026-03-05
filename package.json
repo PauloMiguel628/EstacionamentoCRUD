@@ -1,0 +1,14 @@
+{
+  "name": "projeto-estacionamento",
+  "version": "1.0.0",
+  "description": "Sistema de controle de vagas de estacionamento",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "sqlite3": "^5.1.7"
+  }
+}
